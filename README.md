@@ -85,4 +85,4 @@ None of these measures are mine.
 - **xwOBA** is a Statcast measure from MLB Advanced Media, as published on Baseball Savant.
 - **FIP**, which I considered and set aside, is Tom Tango's measure, building on Voros McCracken's research on pitching independent of defense.
 - **Software:** [pandas](https://pandas.pydata.org), [NumPy](https://numpy.org), [Matplotlib](https://matplotlib.org) and [pytest](https://pytest.org), all open source.
-- **AI:** I built this with Claude, made by Anthropic, which helped write the code, the analysis and this write-up.
+- **AI:** I built this with Claude, made by Anthropic, which helped write the code.
