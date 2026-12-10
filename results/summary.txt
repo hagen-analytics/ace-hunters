@@ -1,0 +1,44 @@
+league xwOBA vs aces 0.276, vs everyone else 0.325, graded PA 549,223
+hitters with 1000+ PA: 225
+largest opponent adjustment among them: 0.0025
+season pairs: 263 from 168 hitters
+correlation with next season's xwOBA against aces (95% interval):
+  this season against aces: 0.15 (0.01 to 0.29)
+  this season against all pitching: 0.43 (0.28 to 0.54)
+year-to-year correlation, edge against aces: -0.15
+year-to-year correlation, overall hitting: 0.64
+
+Top 10 by xwOBA against aces (1000+ PA)
+                  name  ace_xwoba  adj_xwoba  pa_ace
+          Judge, Aaron      0.407      0.456   337.0
+            Soto, Juan      0.398      0.438   388.0
+       Alvarez, Yordan      0.388      0.424   299.0
+        Ohtani, Shohei      0.383      0.424   423.0
+       Witt Jr., Bobby      0.348      0.384   411.0
+Guerrero Jr., Vladimir      0.340      0.379   426.0
+         Seager, Corey      0.336      0.382   315.0
+    Contreras, Willson      0.335      0.367   297.0
+   Tatis Jr., Fernando      0.333      0.378   354.0
+          Marte, Ketel      0.332      0.377   356.0
+
+Holds up best
+               name  holds_up  pa_ace
+ Hernández, Teoscar     0.036   340.0
+       Peña, Jeremy     0.036   328.0
+    Tovar, Ezequiel     0.031   315.0
+Kiner-Falefa, Isiah     0.030   250.0
+      Ruiz, Keibert     0.028   232.0
+
+Fades most
+             name  holds_up  pa_ace
+  Schwarber, Kyle    -0.042   391.0
+ Freeman, Freddie    -0.035   380.0
+Acuña Jr., Ronald    -0.034   204.0
+    Stowers, Kyle    -0.033   244.0
+     Lile, Daylen    -0.031   195.0
+
+2024: 106 aces, rating cutoff 0.303
+
+2025: 100 aces, rating cutoff 0.302
+
+2026: 101 aces, rating cutoff 0.301
